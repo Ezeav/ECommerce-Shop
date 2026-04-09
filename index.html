@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="NovaShop - Tienda online moderna y responsive para venta de productos."
+    />
+    <title>NovaShop | Tienda Online Premium</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar__inner">
+        <a href="#" class="logo">Nova<span>Shop</span></a>
+        <nav class="nav" id="mainNav">
+          <a href="#productos">Productos</a>
+          <a href="#categorias">Categorías</a>
+          <a href="#beneficios">Beneficios</a>
+          <a href="#opiniones">Opiniones</a>
+        </nav>
+        <div class="topbar__actions">
+          <button class="icon-btn" id="themeToggle" aria-label="Cambiar tema">
+            <span>🌙</span>
+          </button>
+          <button class="icon-btn cart-btn" id="openCart" aria-label="Abrir carrito">
+            🛒<span id="cartCount">0</span>
+          </button>
+          <button class="menu-btn" id="menuBtn" aria-label="Abrir menú">☰</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero__grid">
+          <div class="hero__content">
+            <p class="tag">Colección 2026</p>
+            <h1>La tienda online que convierte visitas en ventas.</h1>
+            <p>
+              Diseño elegante, productos destacados y experiencia rápida en cualquier
+              dispositivo. Un frontend listo para enamorar clientes.
+            </p>
+            <div class="hero__cta">
+              <a href="#productos" class="btn btn--primary">Comprar ahora</a>
+              <a href="#beneficios" class="btn btn--ghost">Ver beneficios</a>
+            </div>
+            <div class="hero__stats">
+              <div><strong>+12k</strong><span>Clientes felices</span></div>
+              <div><strong>98%</strong><span>Satisfacción</span></div>
+              <div><strong>24h</strong><span>Envío express</span></div>
+            </div>
+          </div>
+          <div class="hero__visual">
+            <div class="hero-card">
+              <p>Producto estrella</p>
+              <h3>Aurora SmartWatch Pro</h3>
+              <strong>$129.990</strong>
+              <span>Incluye envío gratis hoy</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="categorias">
+        <div class="container">
+          <div class="section__head">
+            <h2>Explora por categoría</h2>
+            <p>Todo lo que tus clientes buscan en un solo lugar.</p>
+          </div>
+          <div class="categories">
+            <article>🎧 Audio</article>
+            <article>⌚ Wearables</article>
+            <article>🏠 Hogar</article>
+            <article>💻 Tech</article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--highlight" id="productos">
+        <div class="container">
+          <div class="section__head">
+            <h2>Productos destacados</h2>
+            <p>Seleccionados por calidad, diseño y valor.</p>
+          </div>
+          <div class="products" id="productList"></div>
+        </div>
+      </section>
+
+      <section class="section" id="beneficios">
+        <div class="container benefits">
+          <article>
+            <h3>Pago seguro</h3>
+            <p>Protección avanzada en cada compra.</p>
+          </article>
+          <article>
+            <h3>Soporte 24/7</h3>
+            <p>Atención cercana para resolver cualquier duda.</p>
+          </article>
+          <article>
+            <h3>Devolución fácil</h3>
+            <p>Hasta 30 días para cambios y devoluciones.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="opiniones">
+        <div class="container">
+          <div class="section__head">
+            <h2>Lo que dicen los clientes</h2>
+            <p>Prueba social que impulsa conversiones.</p>
+          </div>
+          <div class="testimonials">
+            <article>
+              <p>"Compré en 2 minutos y me llegó al día siguiente. Tremendo."</p>
+              <span>- Camila R.</span>
+            </article>
+            <article>
+              <p>"Se ve profesional, rápido y da mucha confianza para comprar."</p>
+              <span>- Lucas M.</span>
+            </article>
+            <article>
+              <p>"La mejor experiencia móvil que vi en una tienda demo."</p>
+              <span>- Sofía P.</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--faq">
+        <div class="container">
+          <div class="section__head">
+            <h2>Preguntas frecuentes</h2>
+          </div>
+          <div class="faq">
+            <details>
+              <summary>¿Esta página incluye backend?</summary>
+              <p>No, es una demo frontend lista para conectar con tu API cuando quieras.</p>
+            </details>
+            <details>
+              <summary>¿Es responsive?</summary>
+              <p>Sí, está optimizada para celular, tablet y escritorio.</p>
+            </details>
+            <details>
+              <summary>¿Puedo personalizar colores y productos?</summary>
+              <p>Totalmente. El código está ordenado para editar rápido.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section newsletter">
+        <div class="container newsletter__box">
+          <div>
+            <h2>Recibe ofertas exclusivas</h2>
+            <p>Suscríbete y obtén un 10% de descuento en tu primera compra.</p>
+          </div>
+          <form id="newsletterForm">
+            <input type="email" placeholder="Tu email" required />
+            <button type="submit" class="btn btn--primary">Suscribirme</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <aside class="cart-panel" id="cartPanel" aria-hidden="true">
+      <div class="cart-panel__header">
+        <h3>Tu carrito</h3>
+        <button class="icon-btn" id="closeCart" aria-label="Cerrar carrito">✕</button>
+      </div>
+      <div class="cart-panel__items" id="cartItems">
+        <p class="empty">Tu carrito está vacío.</p>
+      </div>
+      <div class="cart-panel__footer">
+        <div>
+          <span>Total</span>
+          <strong id="cartTotal">$0</strong>
+        </div>
+        <button class="btn btn--primary btn--full">Finalizar compra</button>
+      </div>
+    </aside>
+    <div class="overlay" id="overlay"></div>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <p>© 2026 NovaShop. Demo frontend e-commerce premium.</p>
+        <a href="#">Política de privacidad</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
